@@ -445,7 +445,7 @@ With `FetchContent`:
 include(FetchContent)
 FetchContent_Declare(edera
         GIT_REPOSITORY https://github.com/Flab/edera-containers.git
-        GIT_TAG        main)
+        GIT_TAG        v0.1)
 FetchContent_MakeAvailable(edera)
 target_link_libraries(my_game PRIVATE edera::edera)
 ```
