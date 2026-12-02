@@ -444,8 +444,8 @@ With `FetchContent`:
 ```cmake
 include(FetchContent)
 FetchContent_Declare(edera
-        GIT_REPOSITORY <edera repository URL>
-        GIT_TAG        <tag or commit>)
+        GIT_REPOSITORY https://github.com/Flab/edera-containers.git
+        GIT_TAG        main)
 FetchContent_MakeAvailable(edera)
 target_link_libraries(my_game PRIVATE edera::edera)
 ```
